@@ -7,7 +7,7 @@
   "homepage": "https://useflowapi.com/mcp?utm_source=npm&utm_medium=useflowapi-mcp&utm_campaign=b2d-mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/opusnewbee-pixel/useflowapi-mcp.git"
+    "url": "git+https://github.com/opusnewbee-pixel/useflowapi-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/opusnewbee-pixel/useflowapi-mcp/issues"
@@ -16,7 +16,7 @@
     "node": ">=20.0.0"
   },
   "bin": {
-    "useflowapi-mcp": "./dist/cli.js"
+    "useflowapi-mcp": "dist/cli.js"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
