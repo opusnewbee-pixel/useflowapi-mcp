@@ -7,6 +7,12 @@ Official stdio [Model Context Protocol (MCP)](https://modelcontextprotocol.io) s
 - API docs & OpenAPI 3.1: <https://useflowapi.com/docs/quickstart>
 - Source & issues: <https://github.com/opusnewbee-pixel/useflowapi-mcp>
 
+## Glama MCP Directory
+
+Browse tools, inspect the quality score, or test the remote endpoint on [Glama MCP](https://glama.ai/mcp/connectors/io.github.opusnewbee-pixel/flowapi).
+
+[![UseFlowAPI MCP connector](https://glama.ai/mcp/connectors/io.github.opusnewbee-pixel/flowapi/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.opusnewbee-pixel/flowapi)
+
 ## Quick Start (`npx -y @useflowapi/mcp`)
 
 Set `USEFLOWAPI_API_KEY` to a `$0` test key (`flow_sk_test_…`) or a live key (`flow_sk_live_…`) from <https://useflowapi.com/console/apikeys>. Optionally override `USEFLOWAPI_BASE_URL` (defaults to `https://useflowapi.com`).
