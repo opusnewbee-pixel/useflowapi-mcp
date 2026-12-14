@@ -1,0 +1,65 @@
+{
+  "name": "@useflowapi/mcp",
+  "version": "0.1.0",
+  "description": "Official stdio MCP server for UseFlowAPI (useflowapi.com) — generate AI images and videos across 26+ live models with flat USD pricing, automatic refunds, and transparent watchlist alias routing.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://useflowapi.com/mcp?utm_source=npm&utm_medium=useflowapi-mcp&utm_campaign=b2d-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/opusnewbee-pixel/useflowapi-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/opusnewbee-pixel/useflowapi-mcp/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "useflowapi-mcp": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "useflowapi",
+    "flowapi",
+    "ai-image-generation",
+    "ai-video-generation",
+    "happywan",
+    "seedance",
+    "nano-banana",
+    "flux",
+    "kling",
+    "veo"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/cli.js",
+    "prepack": "npm run build",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@types/node": "^22.20.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}

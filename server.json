@@ -1,0 +1,50 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.opusnewbee-pixel/useflowapi-mcp",
+  "title": "UseFlowAPI MCP Server",
+  "description": "Generate AI images and videos across 26+ models (Nano Banana 3, FLUX 3.1, HappyWan, Seedance 2.5, Kling 4.0, Veo 3.1) with flat USD pricing and 100% auto-refunds.",
+  "version": "0.1.0",
+  "websiteUrl": "https://useflowapi.com/mcp",
+  "repository": {
+    "url": "https://github.com/opusnewbee-pixel/useflowapi-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@useflowapi/mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "USEFLOWAPI_API_KEY",
+          "description": "UseFlowAPI API key (flow_sk_live_... or $0 flow_sk_test_... key from https://useflowapi.com/console/apikeys).",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "USEFLOWAPI_BASE_URL",
+          "description": "Optional API base URL override (defaults to https://useflowapi.com).",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://useflowapi.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <USEFLOWAPI_API_KEY>",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
